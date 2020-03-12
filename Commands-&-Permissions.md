@@ -1,5 +1,3 @@
-# Commands & Permissions
-
 /customcraft create \<craftName\>
 
 Permission : customcraft.create
